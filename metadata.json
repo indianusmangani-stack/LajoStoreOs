@@ -1,0 +1,6 @@
+{
+  "name": "Lajo Store OS",
+  "description": "Enterprise-grade multi-tenant B2B/B2C commerce suite. Includes Web Admin, Customer PWA, POS, Inventory, Billing, Khata, Direct UPI, Reward Fund, Subscription, Delivery Logistics, Broadcast Engine, CRM Engagement, and custom Plugin Framework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
